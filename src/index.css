@@ -1,0 +1,20 @@
+@import 'tailwindcss';
+/* Scroll bar customization */
+::-webkit-scrollbar {
+  width: 8px; /* scrollbar kengligi */
+}
+
+::-webkit-scrollbar-track {
+  background: #202020; /* track rangi */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #383838; /* scroll thumb rangi */
+  border-radius: 4px;
+  border: 2px solid #202020; /* track bilan moslashtirish */
+}
+/* Firefox scroll bar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #383838 #202020; /* thumb track */
+}
